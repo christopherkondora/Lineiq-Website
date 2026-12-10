@@ -513,15 +513,15 @@ const hu: Dictionary = {
     // Four per mode, so the grid does not reflow.
     bands: {
       monthly: {
-        "mo-under-2k": "150 000 Ft alatt / hó",
-        "mo-2-5k": "150 000 – 400 000 Ft / hó",
-        "mo-5-10k": "400 000 – 800 000 Ft / hó",
-        "mo-10k-up": "800 000 Ft felett / hó",
+        "mo-under-2k": "400 000 Ft alatt / hó",
+        "mo-2-5k": "400 000 – 1 000 000 Ft / hó",
+        "mo-5-10k": "1 000 000 – 1 600 000 Ft / hó",
+        "mo-10k-up": "1 600 000 Ft felett / hó",
       },
       "one-time": {
-        "ot-under-15k": "500 000 Ft alatt",
-        "ot-15-30k": "500 000 – 1 500 000 Ft",
-        "ot-30-75k": "1 500 000 – 4 000 000 Ft",
+        "ot-under-15k": "1 000 000 Ft alatt",
+        "ot-15-30k": "1 000 000 – 2 200 000 Ft",
+        "ot-30-75k": "2 200 000 – 4 000 000 Ft",
         "ot-75k-up": "4 000 000 Ft felett",
       },
     },
@@ -579,6 +579,8 @@ const hu: Dictionary = {
   // company name are in data/footer.ts.
   footer: {
     studio: "Stúdió",
+    seat: "Székhely:",
+    workFrom: "Ahol dolgozunk:",
     sitemap: "Oldaltérkép",
     connect: "Kapcsolat",
     legal: "Jogi",

@@ -50,6 +50,7 @@ const de: LegalTexts = {
         heading: "Geltungsbereich",
         blocks: [
           "Diese Bedingungen gelten für alle Besucher der Website und für alle ihre Sprachfassungen. Mit der Nutzung der Website erkennen Sie sie an; wenn Sie nicht einverstanden sind, nutzen Sie die Website bitte nicht.",
+          "Die Website und unsere Leistungen richten sich ausschließlich an Unternehmer, nicht an Verbraucher. Verträge schließen wir nur mit einer Partei, die in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt: einem Unternehmen oder einer mit Steuernummer registrierten Person.",
           "Diese Bedingungen regeln die Nutzung der Website. Unsere Leistungen erbringen wir ausschließlich auf Grundlage eines gesonderten, schriftlich geschlossenen Vertrags; für eine solche Zusammenarbeit ist dieser Vertrag maßgeblich.",
         ],
       },
@@ -91,14 +92,14 @@ const de: LegalTexts = {
         heading: "Haftung",
         blocks: [
           "Wir bemühen uns, die Inhalte der Website korrekt und aktuell und die Website jederzeit erreichbar zu halten, können beides aber nicht garantieren. Die Inhalte sind allgemeine Informationen und keine individuelle fachliche Beratung.",
-          "Soweit gesetzlich zulässig, schließen wir die Haftung für Schäden aus, die aus der Nutzung der Website, ihrer Nichterreichbarkeit oder aus Entscheidungen auf Grundlage ihrer Inhalte entstehen. Dies gilt nicht für die Haftung für vorsätzlich verursachte Schäden sowie für Vertragsverletzungen, die das Leben, die körperliche Unversehrtheit oder die Gesundheit eines Menschen verletzen; diese kann nach § 6:152 des ungarischen Bürgerlichen Gesetzbuchs (Gesetz V von 2013, Ptk.) nicht ausgeschlossen werden.",
+          "Wir haften nicht für Schäden, die daraus entstehen, dass die Website vorübergehend nicht erreichbar ist (zum Beispiel wegen Wartung oder eines Fehlers des Hosters), oder daraus, dass eine allein auf die allgemeinen Informationen der Website gestützte Entscheidung nicht aufgeht. Diese Beschränkung gilt nicht für vorsätzlich verursachte Schäden und nicht für Schäden an Leben, Körper oder Gesundheit eines Menschen, für die die Haftung nach §§ 6:152 und 6:526 des ungarischen Bürgerlichen Gesetzbuchs (Gesetz V von 2013, Ptk.) nicht beschränkt werden kann, und sie berührt keine Haftung, die nach dem Gesetz nicht beschränkt werden kann.",
           "Verlinkt die Website auf andere Websites, ist für deren Inhalte und die dortige Datenverarbeitung der jeweilige Betreiber verantwortlich.",
         ],
       },
       {
         heading: "Anwendbares Recht und Streitigkeiten",
         blocks: [
-          "Für diese Bedingungen gilt ungarisches Recht, insbesondere das Ptk. und das Eker. tv. Sind Sie Verbraucher, wird Ihnen dadurch nicht der Schutz der zwingenden Bestimmungen des Rechts des Staates entzogen, in dem Sie Ihren gewöhnlichen Aufenthalt haben.",
+          "Für diese Bedingungen gilt ungarisches Recht, insbesondere das Ptk. und das Eker. tv. Nutzt entgegen Abschnitt 2 ein Verbraucher die Website, wird ihm dadurch nicht der Schutz der zwingenden Bestimmungen des Rechts des Staates entzogen, in dem er seinen gewöhnlichen Aufenthalt hat.",
           "Meinungsverschiedenheiten klären wir zuerst im Gespräch; schreiben Sie uns dazu an hello@lineiqgroup.com. Führt das nicht zu einer Lösung, sind für den Rechtsstreit die ungarischen Gerichte zuständig, unbeschadet der zwingenden Zuständigkeitsvorschriften zum Schutz von Verbrauchern.",
         ],
       },
@@ -150,11 +151,11 @@ const de: LegalTexts = {
         blocks: [
           {
             list: [
-              "Wir verarbeiten geschäftliche Kontaktdaten und das, was Sie uns mitteilen, sonst nichts.",
+              "Wir verarbeiten geschäftliche Kontaktdaten und das, was Sie uns mitteilen, sonst nichts. Ihren Namen oder Ihr Bild veröffentlichen wir zu einer Empfehlung nur mit Ihrer Einwilligung.",
               "Über potenzielle Kunden nutzen wir nur öffentliche Informationen, und wir informieren sie spätestens in unserer ersten Nachricht.",
               "Wir verkaufen Ihre Daten nicht und geben sie niemandem für dessen Werbezwecke weiter.",
               "Über Sie wird keine automatisierte Entscheidung getroffen.",
-              "Die Website verwendet weder Analyse noch Tracking und setzt nur dann ein Cookie, wenn Sie eine Sprache wählen.",
+              "Die Website verwendet weder Analyse noch Tracking. Sie setzt nur dann ein Cookie, wenn Sie eine Sprache wählen, und legt im Sitzungsspeicher Ihres Browsers zwei Einträge ab, die beim Schließen des Tabs gelöscht werden (Abschnitt 10).",
             ],
           },
         ],
@@ -258,6 +259,31 @@ const de: LegalTexts = {
             ],
           },
           "**Das Starting Brief.** Zu Beginn der Zusammenarbeit füllen Inhaber und Freigeber des Partners in Tally ein Formular aus: ihre Kontaktdaten und ihre Antworten zum Unternehmen. Zweck und Rechtsgrundlage sind dieselben wie oben. Wir exportieren die Antworten in unseren verschlüsselten Speicher und löschen sie innerhalb von 30 Tagen in Tally; den Export bewahren wir anschließend für die oben genannte Dauer auf.",
+          "**Empfehlungen und Fallstudien.** Wenn der Partner schriftlich zustimmt, zeigen wir unsere gemeinsame Arbeit mit einer Empfehlung oder Fallstudie auf unserer Website, in unseren sozialen Kanälen sowie in unseren Angeboten und Präsentationen. Name, Funktion, Foto, Stimme oder Video einer Person erscheinen dabei nur, wenn diese Person selbst schriftlich eingewilligt hat; der Partner kann nicht für sie einwilligen. Wir fragen Sie direkt.",
+          {
+            facts: [
+              [
+                "Daten",
+                "Name, Funktion, der Name des Unternehmens und der Text der Empfehlung; wenn Sie gesondert eingewilligt haben, Foto, Stimme und Video; Ihre Einwilligung und ein etwaiger Widerruf.",
+              ],
+              [
+                "Zweck",
+                "Unsere Arbeit in unserem eigenen Marketing zu zeigen.",
+              ],
+              [
+                "Rechtsgrundlage",
+                "Artikel 6 Absatz 1 Buchstabe a DSGVO: Ihre Einwilligung. Die Verwendung Ihres Bildes oder einer Aufnahme Ihrer Stimme erfordert nach § 2:48 Absatz 1 des ungarischen Bürgerlichen Gesetzbuchs ebenfalls Ihre Einwilligung. Sie können Ihre Einwilligung jederzeit mit einer E-Mail an contact@lineiqgroup.com widerrufen; der Widerruf macht die frühere Verwendung nicht rechtswidrig.",
+              ],
+              [
+                "Speicherdauer",
+                "Bis zu Ihrem Widerruf. Nach dem Widerruf entfernen wir den Inhalt innerhalb von 30 Tagen aus den Kanälen, die wir betreiben. Ihre Einwilligung und deren Widerruf bewahren wir 5 Jahre nach der Entfernung auf, um sie nachweisen zu können (§ 6:22 des ungarischen Bürgerlichen Gesetzbuchs).",
+              ],
+              [
+                "Pflicht zur Angabe?",
+                "Nein. Ohne Ihre Einwilligung erscheint die Empfehlung nur unter dem Namen des Unternehmens oder gar nicht; für Sie hat das keine Folgen.",
+              ],
+            ],
+          },
         ],
       },
       {
@@ -327,7 +353,7 @@ const de: LegalTexts = {
         ],
       },
       {
-        heading: "Das Sprach-Cookie",
+        heading: "Das Sprach-Cookie und der Sitzungsspeicher",
         blocks: [
           "Die Website verwendet ein einziges Cookie. Ein Cookie ist eine kleine Textdatei, die Ihr Browser auf Ihrem Gerät speichert.",
           {
@@ -358,7 +384,41 @@ const de: LegalTexts = {
               ],
             ],
           },
-          "Dieses Cookie ist für einen von Ihnen ausdrücklich gewünschten Dienst unbedingt erforderlich; nach § 155 Absatz 4 des ungarischen Gesetzes C von 2003 über die elektronische Kommunikation und Artikel 5 Absatz 3 der Richtlinie 2002/58/EG ist dafür keine Einwilligung nötig. Sie können es jederzeit in den Einstellungen Ihres Browsers löschen; die einfachen Adressen öffnen sich dann auf Englisch. Die Website verwendet kein anderes Cookie, lädt keinen Analyse- oder Tracking-Code und liefert ihre Schriftarten von ihrem eigenen Host aus.",
+          "Sie können es jederzeit in den Einstellungen Ihres Browsers löschen; die einfachen Adressen öffnen sich dann auf Englisch.",
+          "**Der Sitzungsspeicher Ihres Browsers (sessionStorage).** Die Website legt im Sitzungsspeicher Ihres Browsers zwei Einträge ab. Sie bleiben auf Ihrem Gerät, die Website sendet sie nicht an uns, und sie werden beim Schließen des Tabs von selbst gelöscht.",
+          {
+            facts: [
+              [
+                "Name",
+                "lineiq-intro",
+              ],
+              [
+                "Zweck",
+                "Die Eröffnungsanimation der Startseite läuft nur einmal pro Sitzung. Die Startseite setzt den Eintrag, wenn die Animation endet.",
+              ],
+              [
+                "Inhalt",
+                "Nur der Wert „true“. Keine Kennung, keine personenbezogenen Daten.",
+              ],
+            ],
+          },
+          {
+            facts: [
+              [
+                "Name",
+                "lineiq-contact-draft",
+              ],
+              [
+                "Zweck",
+                "Wenn Sie dem Link zum Hinweis unter dem Kontaktformular folgen und zurückkehren, sind Ihre Antworten noch da, und Sie müssen das Formular nicht erneut ausfüllen. Entsteht beim Öffnen der Kontaktseite und wird beim Absenden des Formulars gelöscht.",
+              ],
+              [
+                "Inhalt",
+                "Ihre Antworten im Formular (der Firmenname, die E-Mail-Adresse, die gewählten Optionen, die Notiz) und der Schritt, bei dem Sie sind. Bis zum Absenden erreicht er niemanden.",
+              ],
+            ],
+          },
+          "Das Cookie und die beiden Einträge sind für einen von Ihnen ausdrücklich gewünschten Dienst unbedingt erforderlich; dafür ist keine Einwilligung nötig. Die Regel für das Speichern auf Ihrem Gerät ist § 155 Absatz 4 des ungarischen Gesetzes C von 2003 über die elektronische Kommunikation; die Ausnahme für unbedingt Erforderliches steht in Artikel 5 Absatz 3 der Richtlinie 2002/58/EG, die diese Vorschrift umsetzt. Die Website verwendet kein anderes Cookie und keinen anderen Speichereintrag, lädt keinen Analyse- oder Tracking-Code und liefert ihre Schriftarten von ihrem eigenen Host aus.",
         ],
       },
       {
@@ -429,6 +489,7 @@ const de: LegalTexts = {
             list: [
               "**Die Social-Media-Plattformen** (Abschnitt 9), jede nach ihren eigenen Bedingungen.",
               "**Unser Steuerberater und die Steuerbehörde** für die Rechnungsdaten, wie es das Gesetz verlangt.",
+              "**Die Öffentlichkeit:** eine Empfehlung oder Fallstudie, deren Veröffentlichung Sie zugestimmt haben (Abschnitt 6).",
             ],
           },
           "Der Angemessenheitsbeschluss zum EU-US-Datenschutzrahmen ist der Beschluss der Europäischen Kommission vom 10. Juli 2023 (Artikel 45 DSGVO); die Standardvertragsklauseln sind die von der Kommission angenommenen (Artikel 46 DSGVO). Wir verkaufen keine personenbezogenen Daten. Daten geben wir an eine Behörde nur heraus, wo und soweit das Gesetz es verlangt.",
@@ -455,7 +516,7 @@ const de: LegalTexts = {
               "**Berichtigung** (Artikel 16): Sie können unrichtige Daten berichtigen und unvollständige vervollständigen lassen.",
               "**Löschung** (Artikel 17): Sie können Ihre Daten löschen lassen, wenn sie nicht mehr benötigt werden, wenn Sie widersprochen haben oder wenn die Verarbeitung unrechtmäßig ist.",
               "**Einschränkung der Verarbeitung** (Artikel 18): Sie können verlangen, dass wir Ihre Daten nur für eine bestimmte Zeit speichern, zum Beispiel solange ihre Richtigkeit geprüft wird.",
-              "**Datenübertragbarkeit** (Artikel 20): Die Daten, die Sie uns für einen Vertrag oder für vorvertragliche Schritte gegeben haben, können Sie in einem maschinenlesbaren Format erhalten oder an einen anderen Verantwortlichen übermitteln lassen.",
+              "**Datenübertragbarkeit** (Artikel 20): Die Daten, die Sie uns für einen Vertrag, für vorvertragliche Schritte oder mit Ihrer Einwilligung gegeben haben, können Sie in einem maschinenlesbaren Format erhalten oder an einen anderen Verantwortlichen übermitteln lassen.",
               "**Widerspruch** (Artikel 21): Sie können jederzeit aus Gründen, die sich aus Ihrer besonderen Situation ergeben, der Verarbeitung widersprechen, die auf unserem berechtigten Interesse beruht. **Wenn wir Sie wegen unserer Leistungen ansprechen, können Sie jederzeit ohne Angabe von Gründen widersprechen, und wir hören auf.**",
             ],
           },

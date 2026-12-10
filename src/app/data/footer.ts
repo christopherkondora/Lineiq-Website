@@ -39,11 +39,16 @@ export const FOOTER_LEGAL_LINKS: FooterLink[] = [
 ];
 
 /** Channels with no live URL: present, but not links, so no dead link. */
-export const FOOTER_CHANNELS: string[] = ["Instagram", "LinkedIn", "Are.na"];
+export const FOOTER_CHANNELS: string[] = ["Instagram", "Are.na"];
 
 export const FOOTER_STUDIO_NAME = COMPANY.name;
 
-/** Where the studio works, one per line under its name. Not the registered
- *  seat (that is on /terms): the cities the founders work from. Proper nouns
- *  with ISO country codes, so the same in every language. */
+/** The registered seat's town, shown under the studio's name and labelled as
+ *  the seat (footer.seat). The full seat address is on /terms (Eker. tv. 4. §). */
+export const FOOTER_SEAT = "Szombathely, HU";
+
+/** Where the founders work from, labelled as such (footer.workFrom), so that a
+ *  city here is never read as a seat or an establishment of the company
+ *  (legal audit, kontrast-vault#401). Proper nouns with ISO country codes, so
+ *  the same in every language. */
 export const FOOTER_CITIES: string[] = ["Budapest, HU", "Steyr, AT"];
