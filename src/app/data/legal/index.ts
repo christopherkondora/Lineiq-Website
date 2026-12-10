@@ -45,9 +45,12 @@ export const LEGAL_VERSIONS: Record<
   LegalKind,
   { version: string; effective: string }
 > = {
-  terms: { version: "1.0", effective: "2026-10-25" },
+  // 1.1: businesses only (2), a specific liability clause (7), kontrast-vault#401.
+  terms: { version: "1.1", effective: "2026-12-10" },
   // 2.0: the extended notice (Lineiq-Website#38), written in the vault first.
-  privacy: { version: "2.0", effective: "2026-11-09" },
+  // 2.1: the vault's notice v0.6: testimonials (6), the sessionStorage entries
+  // and the corrected storage rule (10), kontrast-vault#401.
+  privacy: { version: "2.1", effective: "2026-12-10" },
 };
 
 export const legalTexts = { en, hu, de };

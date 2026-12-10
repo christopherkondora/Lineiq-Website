@@ -47,6 +47,7 @@ const hu: LegalTexts = {
         heading: "A feltételek hatálya",
         blocks: [
           "Ezek a feltételek a weboldal minden látogatójára és a weboldal minden nyelvi változatára vonatkoznak. A weboldal használatával Ön elfogadja őket; ha nem ért egyet velük, kérjük, ne használja a weboldalt.",
+          "A weboldal és szolgáltatásaink kizárólag vállalkozásoknak szólnak, fogyasztóknak nem. Szerződést csak olyan féllel kötünk, aki szakmája, önálló foglalkozása vagy üzleti tevékenysége körében jár el: egy céggel, vagy adószámmal rendelkező, nyilvántartásba vett vállalkozóval.",
           "A feltételek a weboldal használatát szabályozzák. Szolgáltatásainkat kizárólag külön, írásban kötött szerződés alapján nyújtjuk, és az ilyen együttműködésre a szerződés rendelkezései irányadók.",
         ],
       },
@@ -88,14 +89,14 @@ const hu: LegalTexts = {
         heading: "Felelősség",
         blocks: [
           "Törekszünk arra, hogy a weboldal tartalma pontos és naprakész legyen, és hogy a weboldal folyamatosan elérhető legyen, ezt azonban nem tudjuk garantálni. A tartalom általános tájékoztatás, nem minősül egyedi szakmai tanácsnak.",
-          "A jogszabályok által megengedett legteljesebb mértékben kizárjuk felelősségünket a weboldal használatából, elérhetetlenségéből vagy a tartalmára alapított döntésekből eredő károkért. Ez nem vonatkozik a szándékosan okozott kárért, valamint az emberi életet, testi épséget vagy egészséget megkárosító szerződésszegésért való felelősségre, amelyet a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) 6:152. §-a szerint nem lehet kizárni.",
+          "Nem felelünk azért a kárért, amely abból ered, hogy a weboldal átmenetileg nem érhető el (például karbantartás vagy a tárhelyszolgáltató hibája miatt), vagy hogy egy kizárólag a weboldal általános tájékoztatására alapított döntés nem vált be. Ez a korlátozás nem vonatkozik a szándékosan okozott kárra, sem az emberi életet, testi épséget vagy egészséget megkárosító kárra, amelyért a felelősséget a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) 6:152. §-a és 6:526. §-a szerint nem lehet korlátozni, és nem érinti azt a felelősséget, amelyet jogszabály alapján nem lehet korlátozni.",
           "A külső weboldalakra mutató hivatkozások esetén az ott közzétett tartalomért és az ott folyó adatkezelésért az adott weboldal üzemeltetője felel.",
         ],
       },
       {
         heading: "Irányadó jog és jogviták",
         blocks: [
-          "A feltételekre a magyar jog, különösen a Ptk. és az Eker. tv. rendelkezései irányadók. Ha Ön fogyasztó, ez nem fosztja meg a szokásos tartózkodási helye szerinti ország jogának azon védelmétől, amelytől szerződéssel nem lehet eltérni.",
+          "A feltételekre a magyar jog, különösen a Ptk. és az Eker. tv. rendelkezései irányadók. Ha a weboldalt a 2. pont ellenére fogyasztó használja, ez nem fosztja meg a szokásos tartózkodási helye szerinti ország jogának azon védelmétől, amelytől szerződéssel nem lehet eltérni.",
           "Vitás kérdéseket elsősorban egyeztetéssel rendezünk; ehhez kérjük, írjon nekünk a hello@lineiqgroup.com címre. Ha az egyeztetés nem vezet eredményre, a jogvitára a magyar bíróságok rendelkeznek joghatósággal, a fogyasztókat megillető kötelező joghatósági szabályok sérelme nélkül.",
         ],
       },
@@ -147,11 +148,11 @@ const hu: LegalTexts = {
         blocks: [
           {
             list: [
-              "Üzleti elérhetőségeket és azt kezeljük, amit Ön elmond nekünk, mást nem.",
+              "Üzleti elérhetőségeket és azt kezeljük, amit Ön elmond nekünk, mást nem. A nevét vagy a képét ajánlás mellett csak az Ön hozzájárulásával tesszük közzé.",
               "A potenciális ügyfelekről csak nyilvános információt használunk, és legkésőbb az első üzenetünkben tájékoztatjuk őket.",
               "Adatait nem adjuk el, és senkinek nem adjuk át az ő marketingcéljaira.",
               "Önről automatizált döntés nem születik.",
-              "A weboldal nem használ analitikát vagy követést, és csak akkor állít be egy sütit, ha Ön nyelvet választ.",
+              "A weboldal nem használ analitikát vagy követést. Csak akkor állít be egy sütit, ha Ön nyelvet választ, és a böngészője munkamenet-tárhelyén két bejegyzést tárol, amelyek a lap bezárásakor törlődnek (10. pont).",
             ],
           },
         ],
@@ -255,6 +256,31 @@ const hu: LegalTexts = {
             ],
           },
           "**A Starting Brief.** Az együttműködés elején a partner tulajdonosa és jóváhagyója a Tally-ban kitölt egy űrlapot: elérhetőségeit és a vállalkozásról adott válaszait. A cél és a jogalap a fentiekkel azonos. A válaszokat titkosított tárhelyünkre exportáljuk, és 30 napon belül töröljük a Tally-ból; az exportot ezt követően a fenti ideig őrizzük.",
+          "**Ajánlások és esettanulmányok.** Ha a partner írásban jóváhagyja, a közös munkát ajánlással vagy esettanulmánnyal mutatjuk be a weboldalunkon, közösségi csatornáinkon, ajánlatainkban és előadásainkban. Egy személy neve, beosztása, fényképe, hangja vagy videója csak akkor jelenik meg mellette, ha ehhez maga, írásban hozzájárult; a partner ezt helyette nem adhatja meg. A hozzájárulást közvetlenül Öntől kérjük.",
+          {
+            facts: [
+              [
+                "Kezelt adatok",
+                "Név, beosztás, a cég neve és az ajánlás szövege; ha ehhez külön hozzájárult, fénykép, hang és videó; a hozzájárulása és annak visszavonása.",
+              ],
+              [
+                "Cél",
+                "Munkánk bemutatása a saját marketingünkben.",
+              ],
+              [
+                "Jogalap",
+                "A GDPR 6. cikk (1) bekezdés a) pontja: az Ön hozzájárulása. Képmás és hangfelvétel felhasználásához a Ptk. 2:48. § (1) bekezdése szerint is az Ön hozzájárulása szükséges. A hozzájárulását bármikor visszavonhatja a contact@lineiqgroup.com címre írt e-maillel; a visszavonás a korábbi felhasználást nem teszi jogellenessé.",
+              ],
+              [
+                "Időtartam",
+                "A visszavonásig. A visszavonás után 30 napon belül eltávolítjuk a tartalmat az általunk kezelt felületekről. A hozzájárulást és a visszavonást az eltávolítás után 5 évig őrizzük, hogy igazolni tudjuk (Ptk. 6:22. §).",
+              ],
+              [
+                "Kötelező-e megadni?",
+                "Nem. Ha nem járul hozzá, az ajánlás csak a cég nevével jelenik meg, vagy egyáltalán nem; ennek Önre nézve nincs következménye.",
+              ],
+            ],
+          },
         ],
       },
       {
@@ -324,7 +350,7 @@ const hu: LegalTexts = {
         ],
       },
       {
-        heading: "A nyelvválasztó süti",
+        heading: "A nyelvválasztó süti és a böngésző munkamenet-tárhelye",
         blocks: [
           "A weboldal egyetlen sütit (cookie-t) használ. A süti egy kis szöveges fájl, amelyet a böngésző az Ön eszközén tárol.",
           {
@@ -355,7 +381,41 @@ const hu: LegalTexts = {
               ],
             ],
           },
-          "Ez a süti az Ön által kifejezetten kért szolgáltatás nyújtásához feltétlenül szükséges, ezért az elektronikus hírközlésről szóló 2003. évi C. törvény 155. § (4) bekezdése, illetve a 2002/58/EK irányelv 5. cikk (3) bekezdése alapján nem kell hozzá hozzájárulás. A sütit bármikor törölheti a böngészője beállításaiban; ezt követően a weboldal egyszerű címei angolul nyílnak meg. A weboldal más sütit nem használ, analitikai vagy követőkódot nem tölt be, és a betűtípusokat a saját tárhelyéről szolgálja ki.",
+          "A sütit bármikor törölheti a böngészője beállításaiban; ezt követően a weboldal egyszerű címei angolul nyílnak meg.",
+          "**A böngésző munkamenet-tárhelye (sessionStorage).** A weboldal két bejegyzést tárol a böngészője munkamenet-tárhelyén. Ezek az Ön eszközén maradnak, a weboldal nem küldi el őket nekünk, és a böngészőlap bezárásakor maguktól törlődnek.",
+          {
+            facts: [
+              [
+                "Neve",
+                "lineiq-intro",
+              ],
+              [
+                "Célja",
+                "A főoldal nyitóanimációja munkamenetenként csak egyszer fusson le. A főoldal az animáció végén állítja be.",
+              ],
+              [
+                "Tartalma",
+                "Kizárólag a „true” érték. Azonosítót és személyes adatot nem tartalmaz.",
+              ],
+            ],
+          },
+          {
+            facts: [
+              [
+                "Neve",
+                "lineiq-contact-draft",
+              ],
+              [
+                "Célja",
+                "Ha a kapcsolatfelvételi űrlapról az alatta lévő tájékoztató linkjére kattint, majd visszatér, a válaszai megmaradnak, és nem kell újra kitöltenie. A Kapcsolat oldal megnyitásakor jön létre, és az űrlap elküldésekor törlődik.",
+              ],
+              [
+                "Tartalma",
+                "Az űrlapba beírt válaszai (a cégnév, az e-mail-cím, a választott lehetőségek, a megjegyzés) és az, hogy melyik lépésnél tart. Az űrlap elküldéséig senkihez nem jut el.",
+              ],
+            ],
+          },
+          "A süti és a két bejegyzés az Ön által kifejezetten kért szolgáltatás nyújtásához feltétlenül szükséges, ezért nem kell hozzájuk hozzájárulás. Az eszközén való tárolás szabálya az elektronikus hírközlésről szóló 2003. évi C. törvény 155. § (4) bekezdése; a feltétlenül szükséges tárolásra vonatkozó kivételt a 2002/58/EK irányelv 5. cikk (3) bekezdése rögzíti, amelyet ez a rendelkezés ültet át. A weboldal más sütit vagy tárhelybejegyzést nem használ, analitikai vagy követőkódot nem tölt be, és a betűtípusokat a saját tárhelyéről szolgálja ki.",
         ],
       },
       {
@@ -426,6 +486,7 @@ const hu: LegalTexts = {
             list: [
               "**A közösségimédia-platformok** (9. pont), mindegyik a saját feltételei szerint.",
               "**Könyvelőnk és az adóhatóság** a számlázási adatok tekintetében, a jogszabályok szerint.",
+              "**A nyilvánosság:** az ajánlás és az esettanulmány, amelynek közzétételéhez Ön hozzájárult (6. pont).",
             ],
           },
           "Az EU–USA adatvédelmi keretrendszerről szóló megfelelőségi határozat az Európai Bizottság 2023. július 10-i határozata (GDPR 45. cikk); az általános adatvédelmi kikötések a Bizottság által elfogadott kikötések (GDPR 46. cikk). Személyes adatot nem adunk el. Hatóságnak csak jogszabályban előírt esetben és mértékben adunk ki adatot.",
@@ -452,7 +513,7 @@ const hu: LegalTexts = {
               "**Helyesbítés** (16. cikk): kérheti a pontatlan adatok javítását és a hiányosak kiegészítését.",
               "**Törlés** (17. cikk): kérheti adatai törlését, ha már nincs rájuk szükség, ha tiltakozott, vagy ha az adatkezelés jogellenes.",
               "**Az adatkezelés korlátozása** (18. cikk): kérheti, hogy adatait meghatározott ideig csak tároljuk, például amíg pontosságukat ellenőrizzük.",
-              "**Adathordozhatóság** (20. cikk): a szerződés vagy a szerződés előtti lépések céljából megadott adatait géppel olvasható formában megkaphatja, vagy kérheti, hogy egy másik adatkezelőnek továbbítsuk őket.",
+              "**Adathordozhatóság** (20. cikk): a szerződés vagy a szerződés előtti lépések céljából, illetve a hozzájárulása alapján megadott adatait géppel olvasható formában megkaphatja, vagy kérheti, hogy egy másik adatkezelőnek továbbítsuk őket.",
               "**Tiltakozás** (21. cikk): a jogos érdekünkön alapuló adatkezelés ellen a saját helyzetével kapcsolatos okból bármikor tiltakozhat. **Ha szolgáltatásainkkal kapcsolatban keressük meg, bármikor, indokolás nélkül tiltakozhat, és abbahagyjuk.**",
             ],
           },

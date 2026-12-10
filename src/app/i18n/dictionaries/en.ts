@@ -507,19 +507,23 @@ const en = {
     // The budget switch's accessible name.
     switchLabel: "Show one-time budgets instead of monthly",
     // The figures are per language: forints on /hu, euros elsewhere
-    // (Lineiq-Website#13). Four per mode, so the grid does not reflow.
+    // (Lineiq-Website#13). Four per mode, so the grid does not reflow. The
+    // edges follow the published prices (Pricing Model v2.1, 2026-12-10):
+    // maintenance plans from €1,000 to €3,850 a month, project prices from
+    // €2,500 to €10,000 per category; above the top edge, several categories
+    // or plans together. The lowest band sits below every price.
     bands: {
       monthly: {
         "mo-under-2k": "Under €1,000 / mo",
         "mo-2-5k": "€1,000 – 2,500 / mo",
-        "mo-5-10k": "€2,500 – 5,000 / mo",
-        "mo-10k-up": "€5,000+ / mo",
+        "mo-5-10k": "€2,500 – 4,000 / mo",
+        "mo-10k-up": "€4,000+ / mo",
       },
       "one-time": {
-        "ot-under-15k": "Under €3,000",
-        "ot-15-30k": "€3,000 – 8,000",
-        "ot-30-75k": "€8,000 – 20,000",
-        "ot-75k-up": "€20,000+",
+        "ot-under-15k": "Under €2,500",
+        "ot-15-30k": "€2,500 – 5,500",
+        "ot-30-75k": "€5,500 – 10,000",
+        "ot-75k-up": "€10,000+",
       },
     },
     review: {
@@ -575,6 +579,10 @@ const en = {
   // company name are in data/footer.ts.
   footer: {
     studio: "Studio",
+    // Labels in the studio column: the registered seat, and the cities the
+    // founders work from (data/footer.ts).
+    seat: "Registered seat:",
+    workFrom: "Where we work:",
     sitemap: "Sitemap",
     connect: "Connect",
     legal: "Legal",

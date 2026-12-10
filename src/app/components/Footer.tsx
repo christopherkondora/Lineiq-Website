@@ -8,6 +8,7 @@ import { format } from "../i18n/format";
 import {
   FOOTER_CHANNELS,
   FOOTER_CITIES,
+  FOOTER_SEAT,
   FOOTER_LEGAL_LINKS,
   FOOTER_SITEMAP,
   FOOTER_STUDIO_NAME,
@@ -23,12 +24,10 @@ export default function Footer({ t }: { t: Dictionary["footer"] }) {
             <p className={styles.label}>{t.studio}</p>
             <p className={styles.text}>
               {FOOTER_STUDIO_NAME}
-              {FOOTER_CITIES.map((city) => (
-                <span key={city}>
-                  <br />
-                  {city}
-                </span>
-              ))}
+              <br />
+              {t.seat} {FOOTER_SEAT}
+              <br />
+              {t.workFrom} {FOOTER_CITIES.join(" · ")}
             </p>
           </div>
           <div className={`${styles.col} ${styles.colSitemap}`}>

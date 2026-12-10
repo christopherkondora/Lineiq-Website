@@ -513,14 +513,14 @@ const de: Dictionary = {
       monthly: {
         "mo-under-2k": "Unter 1.000 € / Monat",
         "mo-2-5k": "1.000 – 2.500 € / Monat",
-        "mo-5-10k": "2.500 – 5.000 € / Monat",
-        "mo-10k-up": "Ab 5.000 € / Monat",
+        "mo-5-10k": "2.500 – 4.000 € / Monat",
+        "mo-10k-up": "Ab 4.000 € / Monat",
       },
       "one-time": {
-        "ot-under-15k": "Unter 3.000 €",
-        "ot-15-30k": "3.000 – 8.000 €",
-        "ot-30-75k": "8.000 – 20.000 €",
-        "ot-75k-up": "Ab 20.000 €",
+        "ot-under-15k": "Unter 2.500 €",
+        "ot-15-30k": "2.500 – 5.500 €",
+        "ot-30-75k": "5.500 – 10.000 €",
+        "ot-75k-up": "Ab 10.000 €",
       },
     },
     review: {
@@ -581,6 +581,8 @@ const de: Dictionary = {
   // company name are in data/footer.ts.
   footer: {
     studio: "Studio",
+    seat: "Sitz:",
+    workFrom: "Wo wir arbeiten:",
     sitemap: "Sitemap",
     connect: "Vernetzen",
     legal: "Rechtliches",

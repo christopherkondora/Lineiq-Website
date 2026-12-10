@@ -50,6 +50,7 @@ const en: LegalTexts = {
         heading: "Scope",
         blocks: [
           "These terms apply to every visitor of the website and to every language version of it. By using the website you accept them; if you do not agree with them, please do not use the website.",
+          "The website and our services are for businesses only, not for consumers. We contract only with a party acting in the course of its trade, business or profession: a company, or a person registered in business with a tax number.",
           "These terms govern the use of the website. We provide our services only under a separate contract concluded in writing, and any such engagement is governed by that contract.",
         ],
       },
@@ -91,14 +92,14 @@ const en: LegalTexts = {
         heading: "Liability",
         blocks: [
           "We aim to keep the website's content accurate and up to date, and the website available at all times, but we cannot guarantee either. The content is general information, not individual professional advice.",
-          "To the fullest extent the law permits, we exclude liability for damage arising from the use of the website, its unavailability, or decisions based on its content. This does not apply to liability for damage caused intentionally, or for a breach of contract that harms human life, physical integrity or health, which under Section 6:152 of Act V of 2013 on the Civil Code (the Civil Code) cannot be excluded.",
+          "We are not liable for damage arising from the website being temporarily unavailable (for example during maintenance or through a fault of the host), or from a decision based solely on the website's general information not working out. This limitation does not apply to damage caused intentionally, or to damage to human life, physical integrity or health, for which liability cannot be limited under Sections 6:152 and 6:526 of Act V of 2013 on the Civil Code (the Civil Code), and it does not affect any liability that the law does not allow to be limited.",
           "Where the website links to other websites, the operator of each such website is responsible for its content and for the data processing there.",
         ],
       },
       {
         heading: "Governing law and disputes",
         blocks: [
-          "These terms are governed by Hungarian law, in particular the Civil Code and the E-Commerce Act. If you are a consumer, this does not deprive you of the protection of the law of the country where you habitually reside that cannot be derogated from by contract.",
+          "These terms are governed by Hungarian law, in particular the Civil Code and the E-Commerce Act. If, despite section 2, a consumer uses the website, this does not deprive them of the protection of the law of the country where they habitually reside that cannot be derogated from by contract.",
           "We settle disagreements by talking first; please write to us at hello@lineiqgroup.com. If that does not resolve the matter, the Hungarian courts have jurisdiction over the dispute, without prejudice to the mandatory rules of jurisdiction that protect consumers.",
         ],
       },
@@ -150,11 +151,11 @@ const en: LegalTexts = {
         blocks: [
           {
             list: [
-              "We handle business contact details and what you tell us, nothing more.",
+              "We handle business contact details and what you tell us, nothing more. We publish your name or image with a testimonial only with your consent.",
               "About prospects, we use only information that is public, and we tell you at the latest in our first message.",
               "We do not sell your data, and we do not pass it to anyone for their marketing.",
               "No decision about you is made automatically.",
-              "The website uses no analytics or tracking, and one cookie only if you choose a language.",
+              "The website uses no analytics or tracking. It sets one cookie only if you choose a language, and keeps two entries in your browser's session storage, which are deleted when you close the tab (section 10).",
             ],
           },
         ],
@@ -258,6 +259,31 @@ const en: LegalTexts = {
             ],
           },
           "**The Starting Brief.** At the start of an engagement the partner's owner and approver fill in a form in Tally: their contact details and their answers about the business. Same purpose and legal basis as above. We export the answers to our encrypted storage and delete them from Tally within 30 days; the export is then kept as above.",
+          "**Testimonials and case studies.** If the partner approves in writing, we show our work together in a testimonial or case study on our website, our social channels, and in our proposals and presentations. A person's name, role, photo, voice or video appears with it only if that person has consented in writing; the partner cannot consent for them. We ask you directly.",
+          {
+            facts: [
+              [
+                "Data",
+                "Name, role, the company's name and the testimonial's text; if you consented to it separately, photo, voice and video; your consent and any withdrawal.",
+              ],
+              [
+                "Purpose",
+                "To show our work in our own marketing.",
+              ],
+              [
+                "Legal basis",
+                "Article 6(1)(a) GDPR: your consent. Using your image or a recording of your voice also needs your consent under Section 2:48 (1) of the Civil Code. You can withdraw your consent at any time with an email to contact@lineiqgroup.com; withdrawing does not make earlier use unlawful.",
+              ],
+              [
+                "Kept for",
+                "Until you withdraw. After you withdraw, we remove the content from the channels we control within 30 days. We keep your consent and its withdrawal for 5 years after the removal, to be able to show them (Section 6:22 of the Civil Code).",
+              ],
+              [
+                "Must you give it?",
+                "No. If you do not consent, the testimonial appears under the company's name only, or not at all; that has no consequence for you.",
+              ],
+            ],
+          },
         ],
       },
       {
@@ -327,7 +353,7 @@ const en: LegalTexts = {
         ],
       },
       {
-        heading: "The language cookie",
+        heading: "The language cookie and session storage",
         blocks: [
           "The website uses a single cookie. A cookie is a small text file that your browser stores on your device.",
           {
@@ -358,7 +384,41 @@ const en: LegalTexts = {
               ],
             ],
           },
-          "This cookie is strictly necessary to provide a service you explicitly asked for, so under Section 155(4) of Act C of 2003 on electronic communications and Article 5(3) of Directive 2002/58/EC it needs no consent. You can delete it in your browser's settings; the plain addresses then open in English. The website uses no other cookie, loads no analytics or tracking code, and serves its fonts from its own host.",
+          "You can delete it in your browser's settings; the plain addresses then open in English.",
+          "**Your browser's session storage (sessionStorage).** The website keeps two entries in your browser's session storage. They stay on your device, the website does not send them to us, and they are deleted by themselves when you close the tab.",
+          {
+            facts: [
+              [
+                "Name",
+                "lineiq-intro",
+              ],
+              [
+                "Purpose",
+                "The home page's opening animation plays only once per session. The home page sets it when the animation ends.",
+              ],
+              [
+                "Holds",
+                "Only the value \"true\". No identifier, no personal data.",
+              ],
+            ],
+          },
+          {
+            facts: [
+              [
+                "Name",
+                "lineiq-contact-draft",
+              ],
+              [
+                "Purpose",
+                "If you follow the notice link under the contact form and come back, your answers are still there and you need not fill it in again. Created when the Contact page opens; deleted when the form is sent.",
+              ],
+              [
+                "Holds",
+                "Your answers in the form (the company name, the email address, the options chosen, the note) and the step you are on. It reaches no one until you send the form.",
+              ],
+            ],
+          },
+          "The cookie and the two entries are strictly necessary to provide a service you explicitly asked for, so they need no consent. The rule on storing information on your device is Section 155(4) of Act C of 2003 on electronic communications; the exception for what is strictly necessary is in Article 5(3) of Directive 2002/58/EC, which that section implements. The website uses no other cookie or storage entry, loads no analytics or tracking code, and serves its fonts from its own host.",
         ],
       },
       {
@@ -429,6 +489,7 @@ const en: LegalTexts = {
             list: [
               "**Social media platforms** (section 9), each under its own terms.",
               "**Our accountant and the tax authority**, for invoicing data, as the law requires.",
+              "**The public:** a testimonial or case study you consented to publishing (section 6).",
             ],
           },
           "The adequacy decision on the EU–U.S. Data Privacy Framework is the European Commission's decision of 10 July 2023 (Article 45 GDPR); the standard contractual clauses are those adopted by the Commission (Article 46 GDPR). We do not sell personal data. We disclose data to an authority only where and as far as the law requires.",
@@ -455,7 +516,7 @@ const en: LegalTexts = {
               "**Rectification** (Article 16): have inaccurate data corrected and incomplete data completed.",
               "**Erasure** (Article 17): have your data deleted when it is no longer needed, when you have objected, or when the processing is unlawful.",
               "**Restriction** (Article 18): have your data only stored for a time, for example while its accuracy is checked.",
-              "**Portability** (Article 20): receive the data you gave us for a contract or pre-contract steps in a machine-readable format, or have it sent to another controller.",
+              "**Portability** (Article 20): receive the data you gave us for a contract or pre-contract steps, or with your consent, in a machine-readable format, or have it sent to another controller.",
               "**Objection** (Article 21): object at any time, on grounds relating to your situation, to processing based on our legitimate interest. **If we contact you about our services, you can object at any time without giving a reason, and we stop.**",
             ],
           },
